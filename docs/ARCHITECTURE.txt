@@ -1,0 +1,11 @@
+
+[Client (Expo RN/PWA)]
+  - Auth (Firebase)
+  - Onboarding: language, LMP
+  - Check-in: symptoms + static alert
+        |
+        v
+[Flask API]  /api/checkin
+        |
+        v
+[Firestore]  users/{uid}/checkins/{autoId}
